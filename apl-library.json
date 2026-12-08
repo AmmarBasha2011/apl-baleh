@@ -1,0 +1,20 @@
+{
+  "name": "baleh",
+  "package": "baleh",
+  "version": "1.0.0",
+  "title": "مكتبة baleh — مكتبة baleh للغة APL للغة APL",
+  "description": "مكتبة baleh للغة APL. كلمات عربية للغة APL تلف حزمة baleh.",
+  "entry": "baleh_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "baleh"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "baleh"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-baleh"
+}
