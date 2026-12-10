@@ -3,7 +3,7 @@
  "package": "baleh",
  "version": "1.0.0",
  "title": "مكتبة baleh للغة APL",
- "description": "مكتبة baleh للغة APL. كلمات عربية للغة APL تلف حزمة baleh.",
+ "description": "بناء بوتات مرسال بله بأسماء عربية: بدء الاستقبال الدوري وإيقافه.",
  "entry": "baleh_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
